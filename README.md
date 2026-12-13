@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://zionetix.com/">
-    <img src="https://zionetix.com/logo.png" width="132" alt="Zionetix Solutions logo" />
+    <img src="zionetix-logo.gif" width="300" alt="Zionetix Solutions animated logo" />
   </a>
 </p>
 
